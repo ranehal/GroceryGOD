@@ -1,0 +1,36 @@
+# GroceryGOD data branch: ONLY data is tracked here.
+# The code (scrapers, aggregator, dashboard) lives in the private Vercel project
+# `grocerygod-code`; the Kaggle notebook overlays it on this checkout each cycle.
+# Everything is ignored unless re-included below, so code cannot be committed by accident.
+*
+!*/
+!/.gitignore
+!*.enc
+!*.enc.[0-9][0-9][0-9]
+!*.parquet
+!*_manifest.js
+!*_data.js
+!*.json
+!*.txt
+
+# never: code (even encrypted), plaintext twins of encrypted data, secrets, junk
+*.py.enc
+*.py.enc.[0-9][0-9][0-9]
+history_free.parquet
+history.parquet
+products.parquet
+premium/*.parquet
+*secret*
+*vault*
+*token*
+kernel-metadata.json
+.skills/
+node_modules/
+__pycache__/
+output/
+read later/
+*.orig
+*.hash
+*.part*
+*output.txt
+*.har

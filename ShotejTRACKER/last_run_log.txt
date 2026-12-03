@@ -1,0 +1,11 @@
+Last Run: 2026-12-02 00:28:15
+------------------------------
+Total Scraped: 0
+In Stock: 0
+Out of Stock: 0
+New Items: 0
+Catalog Sweep: SKIPPED (health guard)
+Pages OK: 0
+Last Error: rest_route HTTP 403 | browser tier RuntimeError: browser returned an empty body
+------------------------------
+Categories:

@@ -1,0 +1,19 @@
+Last Run: 2026-12-02 00:29:03
+------------------------------
+Total Scraped: 12468
+Web Scraped: 10589
+App API Scraped: 6920
+Combined Unique: 12468
+------------------------------
+Categories:
+- Snacks: 1503
+- Bakery: 902
+- Fishing: 888
+- Baking & Cooking: 831
+- Beverages: 759
+- Grocery Staples: 666
+- Fresh Produce: 621
+- Fish & Aquarium Supplies: 593
+- daily-bazar: 564
+- Coffee, Tea & Beverages: 416
+... and 46 more.
