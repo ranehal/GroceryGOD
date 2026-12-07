@@ -1,17 +1,17 @@
-Last Run: 2026-12-02 00:32:31
+Last Run: 2026-12-07 14:31:11
 ------------------------------
 Total Scraped: 1800
-New Items: 3
+New Items: 274
 ------------------------------
 Categories:
-- Socks: 95
-- Shampoo: 78
-- Whole Spice: 58
-- Grinded Spice: 37
-- Toothpaste: 37
-- Men’S Perfume: 34
-- Pasteurized Full Cream Milk: 31
-- Imported Wafers: 31
-- Soft Drinks: 31
-- Chocolate Bar: 30
-... and 306 more.
+- Whole Spice: 86
+- Socks: 83
+- Shampoo: 65
+- Grinded Spice: 59
+- Chips: 40
+- Chocolate Bar: 36
+- Imported Wafers: 30
+- Local Biscuit: 27
+- Full Cream Powder Milk: 26
+- Cookies: 26
+... and 296 more.
