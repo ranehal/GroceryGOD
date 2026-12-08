@@ -1,7 +1,7 @@
-Last Run: 2026-12-07 14:31:11
+Last Run: 2026-12-08 06:51:51
 ------------------------------
 Total Scraped: 1800
-New Items: 274
+New Items: 0
 ------------------------------
 Categories:
 - Whole Spice: 86
