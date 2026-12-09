@@ -1,17 +1,17 @@
-Last Run: 2026-12-09 07:32:56
+Last Run: 2026-12-10 04:32:45
 ------------------------------
 Total Scraped: 1800
-New Items: 3
+New Items: 67
 ------------------------------
 Categories:
-- Socks: 94
-- Whole Spice: 82
-- Shampoo: 67
-- Grinded Spice: 55
-- Chips: 42
-- Chocolate Bar: 41
-- Imported Wafers: 27
+- Whole Spice: 95
+- Shampoo: 58
+- Grinded Spice: 57
+- Socks: 53
+- Imported Wafers: 42
+- Chips: 38
+- Feeding Accessories Kit: 35
+- Chocolate Bar: 30
+- Full Cream Powder Milk: 28
 - Local Biscuit: 26
-- Full Cream Powder Milk: 26
-- Men’S Perfume: 26
-... and 289 more.
+... and 293 more.
