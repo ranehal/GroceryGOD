@@ -3399,7 +3399,7 @@
     "old_price": 1400.0,
     "discount_text": "9% OFF",
     "rating": null,
-    "sold": 8
+    "sold": 30
   },
   {
     "id": "ot_887342",
@@ -10005,7 +10005,7 @@
     "old_price": 851.0,
     "discount_text": "22 Tk Off",
     "rating": null,
-    "sold": 41
+    "sold": 54
   },
   {
     "id": "ot_436170",
@@ -11049,7 +11049,7 @@
     "old_price": 671.0,
     "discount_text": "17% OFF",
     "rating": null,
-    "sold": 42
+    "sold": 54
   },
   {
     "id": "ot_1135898",
@@ -12651,7 +12651,7 @@
     "old_price": null,
     "discount_text": "",
     "rating": null,
-    "sold": 28
+    "sold": 34
   },
   {
     "id": "ot_1106768",
@@ -17313,7 +17313,7 @@
     "old_price": 1863.0,
     "discount_text": "35 Tk Off",
     "rating": null,
-    "sold": 55
+    "sold": 31
   },
   {
     "id": "ot_436708",
@@ -26313,7 +26313,7 @@
     "old_price": 3184.0,
     "discount_text": "35% OFF",
     "rating": null,
-    "sold": 37
+    "sold": 32
   },
   {
     "id": "ot_986735",
@@ -28257,7 +28257,7 @@
     "old_price": 100.0,
     "discount_text": "5% OFF",
     "rating": null,
-    "sold": 19
+    "sold": 20
   },
   {
     "id": "ot_717011",
@@ -35223,7 +35223,7 @@
     "old_price": null,
     "discount_text": "",
     "rating": null,
-    "sold": 34
+    "sold": 42
   },
   {
     "id": "ot_1034671",
@@ -38841,7 +38841,7 @@
     "old_price": 2444.0,
     "discount_text": "42% OFF",
     "rating": null,
-    "sold": 56
+    "sold": 36
   },
   {
     "id": "ot_269047",
@@ -41148,16 +41148,16 @@
     "sold": 33
   },
   {
-    "id": "ot_1147087",
-    "name": "soil flute made by pure clay",
+    "id": "ot_436769",
+    "name": "Lavazza Espresso Ground Coffee 250g(italy)",
     "store": "othoba",
-    "category": "Fresh Produce",
-    "category_path": "Groceries > Fresh Produce",
-    "unit": "EGCR1147087",
+    "category": "Beverages",
+    "category_path": "Groceries > Beverages",
+    "unit": "JKT00710",
     "unit_type": "kg",
-    "current_price": 166.0,
-    "normalized_price": 166.0,
-    "image": "https://images.othoba.com/images/thumbs/2859556_soil-flute-made-by-pure-clay_400.jpeg",
+    "current_price": 2179.0,
+    "normalized_price": 8716.0,
+    "image": "https://images.othoba.com/images/thumbs/1230661_lavazza-espresso-ground-coffee-250gitaly_400.jpeg",
     "url": "",
     "first_seen": "2026-12-11",
     "old_price": 333.0,
@@ -59271,7 +59271,7 @@
     "old_price": null,
     "discount_text": "",
     "rating": null,
-    "sold": 15
+    "sold": 50
   },
   {
     "id": "ot_1117916",
@@ -59865,7 +59865,7 @@
     "old_price": null,
     "discount_text": "",
     "rating": null,
-    "sold": 32
+    "sold": 56
   },
   {
     "id": "ot_1107581",
@@ -59955,7 +59955,7 @@
     "old_price": null,
     "discount_text": "",
     "rating": null,
-    "sold": 23
+    "sold": 14
   },
   {
     "id": "ot_1107372",
@@ -60027,7 +60027,7 @@
     "old_price": null,
     "discount_text": "",
     "rating": null,
-    "sold": 45
+    "sold": 14
   },
   {
     "id": "ot_1107248",
@@ -60063,7 +60063,7 @@
     "old_price": null,
     "discount_text": "",
     "rating": null,
-    "sold": 45
+    "sold": 33
   },
   {
     "id": "ot_1107205",
@@ -60459,7 +60459,7 @@
     "old_price": null,
     "discount_text": "",
     "rating": null,
-    "sold": 45
+    "sold": 11
   },
   {
     "id": "ot_1106752",
@@ -60819,7 +60819,7 @@
     "old_price": null,
     "discount_text": "",
     "rating": null,
-    "sold": 35
+    "sold": 18
   },
   {
     "id": "ot_1095718",
@@ -60891,7 +60891,7 @@
     "old_price": 6000.0,
     "discount_text": "25% OFF",
     "rating": null,
-    "sold": 17
+    "sold": 36
   },
   {
     "id": "ot_1087299",
@@ -61035,7 +61035,7 @@
     "old_price": 1529.0,
     "discount_text": "15% OFF",
     "rating": null,
-    "sold": 16
+    "sold": 36
   },
   {
     "id": "ot_1073225",
@@ -61377,7 +61377,7 @@
     "old_price": 350.0,
     "discount_text": "8% OFF",
     "rating": null,
-    "sold": 28
+    "sold": 54
   },
   {
     "id": "ot_1042276",
@@ -61611,7 +61611,7 @@
     "old_price": 1500.0,
     "discount_text": "83 tk Off",
     "rating": null,
-    "sold": 31
+    "sold": 13
   },
   {
     "id": "ot_1031448",
@@ -61629,7 +61629,7 @@
     "old_price": 600.0,
     "discount_text": "33 tk Off",
     "rating": null,
-    "sold": 9
+    "sold": 53
   },
   {
     "id": "ot_1012052",
@@ -61683,7 +61683,7 @@
     "old_price": 1000.0,
     "discount_text": "18% OFF",
     "rating": null,
-    "sold": 15
+    "sold": 27
   },
   {
     "id": "ot_1009527",
@@ -61701,7 +61701,7 @@
     "old_price": 700.0,
     "discount_text": "21% OFF",
     "rating": null,
-    "sold": 19
+    "sold": 51
   },
   {
     "id": "ot_1009526",
@@ -61719,7 +61719,7 @@
     "old_price": 650.0,
     "discount_text": "23% OFF",
     "rating": null,
-    "sold": 49
+    "sold": 53
   },
   {
     "id": "ot_1009525",
@@ -61755,7 +61755,7 @@
     "old_price": null,
     "discount_text": "",
     "rating": null,
-    "sold": 40
+    "sold": 15
   },
   {
     "id": "ot_1009326",
@@ -61791,7 +61791,7 @@
     "old_price": null,
     "discount_text": "",
     "rating": null,
-    "sold": 9
+    "sold": 21
   },
   {
     "id": "ot_1006673",
@@ -62223,7 +62223,7 @@
     "old_price": 1000.0,
     "discount_text": "63% OFF",
     "rating": null,
-    "sold": 27
+    "sold": 16
   },
   {
     "id": "ot_980231",
@@ -65499,7 +65499,7 @@
     "old_price": 344.0,
     "discount_text": "54% OFF",
     "rating": null,
-    "sold": 23
+    "sold": 19
   },
   {
     "id": "ot_843759",
@@ -65571,7 +65571,7 @@
     "old_price": 455.0,
     "discount_text": "70% OFF",
     "rating": null,
-    "sold": 19
+    "sold": 54
   },
   {
     "id": "ot_843449",
@@ -65589,7 +65589,7 @@
     "old_price": 433.0,
     "discount_text": "66% OFF",
     "rating": null,
-    "sold": 25
+    "sold": 20
   },
   {
     "id": "ot_843339",
@@ -65607,7 +65607,7 @@
     "old_price": 455.0,
     "discount_text": "66% OFF",
     "rating": null,
-    "sold": 27
+    "sold": 21
   },
   {
     "id": "ot_843154",
@@ -65661,7 +65661,7 @@
     "old_price": 455.0,
     "discount_text": "66% OFF",
     "rating": null,
-    "sold": 32
+    "sold": 10
   },
   {
     "id": "ot_840614",
@@ -65733,7 +65733,7 @@
     "old_price": 595.0,
     "discount_text": "43% OFF",
     "rating": null,
-    "sold": 22
+    "sold": 34
   },
   {
     "id": "ot_830511",
@@ -65769,7 +65769,7 @@
     "old_price": 580.0,
     "discount_text": "6%OFF",
     "rating": null,
-    "sold": 14
+    "sold": 13
   },
   {
     "id": "ot_819160",
@@ -65859,7 +65859,7 @@
     "old_price": null,
     "discount_text": "",
     "rating": null,
-    "sold": 50
+    "sold": 35
   },
   {
     "id": "ot_778760",
@@ -65895,7 +65895,7 @@
     "old_price": 1323.0,
     "discount_text": "247 Tk Off",
     "rating": null,
-    "sold": 41
+    "sold": 48
   },
   {
     "id": "ot_778650",
@@ -65931,7 +65931,7 @@
     "old_price": 207.0,
     "discount_text": "32% Off",
     "rating": null,
-    "sold": 19
+    "sold": 22
   },
   {
     "id": "ot_778581",
@@ -66057,7 +66057,7 @@
     "old_price": 5520.0,
     "discount_text": "539 Tk Off",
     "rating": null,
-    "sold": 52
+    "sold": 29
   },
   {
     "id": "ot_778425",
@@ -66093,7 +66093,7 @@
     "old_price": 2289.0,
     "discount_text": "339 Tk Off",
     "rating": null,
-    "sold": 22
+    "sold": 53
   },
   {
     "id": "ot_778408",
@@ -66165,7 +66165,7 @@
     "old_price": 633.0,
     "discount_text": "94 Tk Off",
     "rating": null,
-    "sold": 8
+    "sold": 27
   },
   {
     "id": "ot_778308",
@@ -66507,7 +66507,7 @@
     "old_price": 794.0,
     "discount_text": "98 Tk Off",
     "rating": null,
-    "sold": 30
+    "sold": 22
   },
   {
     "id": "ot_777655",
@@ -66633,7 +66633,7 @@
     "old_price": 1323.0,
     "discount_text": "259 Tk Off",
     "rating": null,
-    "sold": 23
+    "sold": 39
   },
   {
     "id": "ot_777440",
@@ -69099,7 +69099,7 @@
     "old_price": 896.0,
     "discount_text": "18% OFF",
     "rating": null,
-    "sold": 47
+    "sold": 28
   },
   {
     "id": "ot_719249",
@@ -69405,7 +69405,7 @@
     "old_price": 850.0,
     "discount_text": "11%OFF",
     "rating": null,
-    "sold": 13
+    "sold": 42
   },
   {
     "id": "ot_708300",
@@ -69675,7 +69675,7 @@
     "old_price": 750.0,
     "discount_text": "9%OFF",
     "rating": null,
-    "sold": 35
+    "sold": 43
   },
   {
     "id": "ot_707277",
@@ -70467,7 +70467,7 @@
     "old_price": 1950.0,
     "discount_text": "3%OFF",
     "rating": null,
-    "sold": 39
+    "sold": 23
   },
   {
     "id": "ot_706146",
@@ -70539,7 +70539,7 @@
     "old_price": 2206.0,
     "discount_text": "5% OFF",
     "rating": null,
-    "sold": 48
+    "sold": 55
   },
   {
     "id": "ot_706132",
@@ -70593,7 +70593,7 @@
     "old_price": 990.0,
     "discount_text": "7%OFF",
     "rating": null,
-    "sold": 33
+    "sold": 26
   },
   {
     "id": "ot_706121",
@@ -72825,7 +72825,7 @@
     "old_price": 500.0,
     "discount_text": "40% Off",
     "rating": null,
-    "sold": 49
+    "sold": 8
   },
   {
     "id": "ot_613404",
@@ -72861,7 +72861,7 @@
     "old_price": 1650.0,
     "discount_text": "33% Off",
     "rating": null,
-    "sold": 29
+    "sold": 36
   },
   {
     "id": "ot_613401",
@@ -72879,7 +72879,7 @@
     "old_price": 950.0,
     "discount_text": "21% Off",
     "rating": null,
-    "sold": 49
+    "sold": 7
   },
   {
     "id": "ot_613353",
@@ -72897,7 +72897,7 @@
     "old_price": 1000.0,
     "discount_text": "15% Off",
     "rating": null,
-    "sold": 46
+    "sold": 52
   },
   {
     "id": "ot_613351",
@@ -72968,6 +72968,438 @@
     "first_seen": "2026-12-11",
     "old_price": 350.0,
     "discount_text": "20% Off",
+    "rating": null,
+    "sold": 38
+  },
+  {
+    "id": "ot_705871",
+    "name": "Shahi Meva Pan Masala 1 box",
+    "store": "othoba",
+    "category": "Baking & Cooking",
+    "category_path": "Groceries > Baking & Cooking",
+    "unit": "RYMT705871",
+    "unit_type": "piece",
+    "current_price": 188.0,
+    "normalized_price": 188.0,
+    "image": "https://images.othoba.com/images/thumbs/1573025_shahi-meva-pan-masala-1-box_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 200.0,
+    "discount_text": "6%OFF",
+    "rating": null,
+    "sold": 44
+  },
+  {
+    "id": "ot_1149729",
+    "name": "Industries Bulk Activated Carbon -100mg Coconut Shell Granular Activated Charcoal (GAC) for Water Filtration - Replacement Media for Pre and Post Carbon Water Filters-Black",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1149729",
+    "unit_type": "kg",
+    "current_price": 286.0,
+    "normalized_price": 286.0,
+    "image": "https://images.othoba.com/images/thumbs/2866743_industries-bulk-activated-carbon-100mg-coconut-shell-granular-activated-charcoal-gac-for-water-filtr_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 495.0,
+    "discount_text": "42% OFF",
+    "rating": null,
+    "sold": 48
+  },
+  {
+    "id": "ot_1149728",
+    "name": "Industries Activated Carbon 250mg for Aquarium & Water Filtration, 4x8 Mesh Coconut Shell Charcoal, Granular Activated Charcoal Water Filter, Replacement Carbon Water Filter Media-250 gm",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1149728",
+    "unit_type": "kg",
+    "current_price": 696.0,
+    "normalized_price": 2784.0,
+    "image": "https://images.othoba.com/images/thumbs/2866738_industries-activated-carbon-250mg-for-aquarium-water-filtration-4x8-mesh-coconut-shell-charcoal-gran_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 985.0,
+    "discount_text": "29% OFF",
+    "rating": null,
+    "sold": 44
+  },
+  {
+    "id": "ot_1149590",
+    "name": "Coconut Shell Cups,  Mini Martini Goblets - Handmade, Polished, Coconut Shell Cocktail Tiki Cups, Hawaiian Theme For Parties, Serve Wine, Dessert, Smoothies-Multicolor",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1149590",
+    "unit_type": "kg",
+    "current_price": 266.0,
+    "normalized_price": 266.0,
+    "image": "https://images.othoba.com/images/thumbs/2866569_coconut-shell-cups-mini-martini-goblets-handmade-polished-coconut-shell-cocktail-tiki-cups-hawaiian-_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 395.0,
+    "discount_text": "33% OFF",
+    "rating": null,
+    "sold": 24
+  },
+  {
+    "id": "ot_1149585",
+    "name": "Coconut Shell Holder for Puja, Natural color, Approx. 6 cm (2.4 inches) Length, Small Size, LARGE-Brown",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1149585",
+    "unit_type": "kg",
+    "current_price": 450.0,
+    "normalized_price": 450.0,
+    "image": "https://images.othoba.com/images/thumbs/2866564_coconut-shell-holder-for-puja-natural-color-approx-6-cm-24-inches-length-small-size-large-brown_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 589.0,
+    "discount_text": "24% OFF",
+    "rating": null,
+    "sold": 50
+  },
+  {
+    "id": "ot_1149581",
+    "name": "ECO-FRIENDLY COCONUT SHELL COFFEE CUP, TEA CUP WITH HANDLE (5.07 OZ) – Sustainable Handmade Natural Coffee Mugs for Hot/Cold Drinks like Cocoa, Milk, Tea, Cappuccino For Christmas-Multicolor",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1149581",
+    "unit_type": "kg",
+    "current_price": 296.0,
+    "normalized_price": 296.0,
+    "image": "https://images.othoba.com/images/thumbs/2866557_eco-friendly-coconut-shell-coffee-cup-tea-cup-with-handle-507-oz-sustainable-handmade-natural-coffee_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 495.0,
+    "discount_text": "40% OFF",
+    "rating": null,
+    "sold": 13
+  },
+  {
+    "id": "ot_1149575",
+    "name": "Coconut shell and wooden mug with wooden spoon (1 set) Handmade wooden coffee mug, tea, coffee or milk cup, camping tea mug-Multicolor",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1149575",
+    "unit_type": "kg",
+    "current_price": 396.0,
+    "normalized_price": 396.0,
+    "image": "https://images.othoba.com/images/thumbs/2866551_coconut-shell-and-wooden-mug-with-wooden-spoon-1-set-handmade-wooden-coffee-mug-tea-coffee-or-milk-c_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 555.0,
+    "discount_text": "29% OFF",
+    "rating": null,
+    "sold": 52
+  },
+  {
+    "id": "ot_1149555",
+    "name": "Unique Handmade Coconut Shell Wood Cute Elephant Coin Piggy Bank Handcrafted Wooden Rustic Hand Carved Decorative Keepsake Saving Money Adorable Kids Room Decor Gift Elephant Bank-Brown",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1149555",
+    "unit_type": "kg",
+    "current_price": 576.0,
+    "normalized_price": 576.0,
+    "image": "https://images.othoba.com/images/thumbs/2866541_unique-handmade-coconut-shell-wood-cute-elephant-coin-piggy-bank-handcrafted-wooden-rustic-hand-carv_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 985.0,
+    "discount_text": "42% OFF",
+    "rating": null,
+    "sold": 11
+  },
+  {
+    "id": "ot_1149551",
+    "name": "Unique Handmade Coconut Shell Wood Cute Fish Coin Piggy Bank Handcrafted Wooden Rustic Hand Carved Decorative Keepsake Saving Money Adorable Kids Room Decor Gift Fish Bank-Brown",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1149551",
+    "unit_type": "kg",
+    "current_price": 1560.0,
+    "normalized_price": 1560.0,
+    "image": "https://images.othoba.com/images/thumbs/2866536_unique-handmade-coconut-shell-wood-cute-fish-coin-piggy-bank-handcrafted-wooden-rustic-hand-carved-d_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 2765.0,
+    "discount_text": "44% OFF",
+    "rating": null,
+    "sold": 27
+  },
+  {
+    "id": "ot_1149285",
+    "name": "Naturally Grown Cracked Corn for Whiskey Shine Bourbon Mash No Chemicals or Pesticides by-1kg",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1149285",
+    "unit_type": "kg",
+    "current_price": 226.0,
+    "normalized_price": 226.0,
+    "image": "https://images.othoba.com/images/thumbs/2866139_naturally-grown-cracked-corn-for-whiskey-shine-bourbon-mash-no-chemicals-or-pesticides-by-1kg_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 275.0,
+    "discount_text": "18% OFF",
+    "rating": null,
+    "sold": 45
+  },
+  {
+    "id": "ot_1148927",
+    "name": "Wooden Potato Masher, Handcrafted Masher, Easy Potato/Fruit Masher Kitchen Wood Accessories, Alu Masher, Potato Crusher-Brown",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1148927",
+    "unit_type": "kg",
+    "current_price": 99.0,
+    "normalized_price": 99.0,
+    "image": "https://images.othoba.com/images/thumbs/2865454_wooden-potato-masher-handcrafted-masher-easy-potatofruit-masher-kitchen-wood-accessories-alu-masher-_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 121.0,
+    "discount_text": "18% OFF",
+    "rating": null,
+    "sold": 45
+  },
+  {
+    "id": "ot_1148905",
+    "name": "Large Size Coconut cup 500ml coconut shell cup, soup cup, natural handmade-Brown",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1148905",
+    "unit_type": "liter",
+    "current_price": 334.0,
+    "normalized_price": 668.0,
+    "image": "https://images.othoba.com/images/thumbs/2865408_large-size-coconut-cup-500ml-coconut-shell-cup-soup-cup-natural-handmade-brown_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 555.0,
+    "discount_text": "40% OFF",
+    "rating": null,
+    "sold": 10
+  },
+  {
+    "id": "ot_1148903",
+    "name": "Unique Handmade Coconut Shell Wood Cute Fish Coin Piggy Bank Handcrafted Wooden Rustic Hand Carved Decorative Keepsake Saving Money Adorable Kids Room Decor Gift Fish Bank-Brown",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1148903",
+    "unit_type": "kg",
+    "current_price": 889.0,
+    "normalized_price": 889.0,
+    "image": "https://images.othoba.com/images/thumbs/2865404_unique-handmade-coconut-shell-wood-cute-fish-coin-piggy-bank-handcrafted-wooden-rustic-hand-carved-d_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 1111.0,
+    "discount_text": "20% OFF",
+    "rating": null,
+    "sold": 18
+  },
+  {
+    "id": "ot_1148845",
+    "name": "Tableware Slotted Spoon Daily Use Serving Utensils Natural Coconut Shell spoon Innovative Multi-purpose dinning Handmade Storage spoon 1ps-Brown",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1148845",
+    "unit_type": "kg",
+    "current_price": 586.0,
+    "normalized_price": 586.0,
+    "image": "https://images.othoba.com/images/thumbs/2865167_tableware-slotted-spoon-daily-use-serving-utensils-natural-coconut-shell-spoon-innovative-multi-purp_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 955.0,
+    "discount_text": "39% OFF",
+    "rating": null,
+    "sold": 28
+  },
+  {
+    "id": "ot_1148841",
+    "name": "Ever Green Wooden Crafts Bangladesh Original Handmade 5 pcs Coconut Shell Kitchenware Set Creative Kitchen Acceccorries 12 inch lenth-Beige",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1148841",
+    "unit_type": "piece",
+    "current_price": 1600.0,
+    "normalized_price": 320.0,
+    "image": "https://images.othoba.com/images/thumbs/2865147_ever-green-wooden-crafts-bangladesh-original-handmade-5-pcs-coconut-shell-kitchenware-set-creative-k_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 3500.0,
+    "discount_text": "54% OFF",
+    "rating": null,
+    "sold": 45
+  },
+  {
+    "id": "ot_1148797",
+    "name": "Hadayaways Coconut Bowl/Coconut Shell Spoons & Forks Set -Wooden Vietnamese Bowl –Eco-Friendly Coconut Shell Bowls –Wooden Smoothie Bowl – Coconut Bowls for Acai/Ramen/Pasta–Coconut Utensils –Set Of 4-coconut",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1148797",
+    "unit_type": "kg",
+    "current_price": 889.0,
+    "normalized_price": 889.0,
+    "image": "https://images.othoba.com/images/thumbs/2864987_hadayaways-coconut-bowlcoconut-shell-spoons-forks-set-wooden-vietnamese-bowl-eco-friendly-coconut-sh_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 2790.0,
+    "discount_text": "68% OFF",
+    "rating": null,
+    "sold": 55
+  },
+  {
+    "id": "ot_1148796",
+    "name": "6 Pack Coconut Bowls and Wooden Spoon, 15 Oz Polished Coconut Bowls, Natural Coconut Shell Bowls Set for Vegan Organic Salad, Smoothie or Buddha Bowls, Kitchen Storage, Lightweight-coconut",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1148796",
+    "unit_type": "piece",
+    "current_price": 1256.0,
+    "normalized_price": 209.33333333333334,
+    "image": "https://images.othoba.com/images/thumbs/2864982_6-pack-coconut-bowls-and-wooden-spoon-15-oz-polished-coconut-bowls-natural-coconut-shell-bowls-set-f_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 2222.0,
+    "discount_text": "43% OFF",
+    "rating": null,
+    "sold": 55
+  },
+  {
+    "id": "ot_1148721",
+    "name": "Oyester Dry Mushroom Mushroom Powder 250g-250mg",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1148721",
+    "unit_type": "kg",
+    "current_price": 1729.0,
+    "normalized_price": 6916.0,
+    "image": "https://images.othoba.com/images/thumbs/2864780_oyester-dry-mushroom-mushroom-powder-250g-250mg_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 3000.0,
+    "discount_text": "42% OFF",
+    "rating": null,
+    "sold": 36
+  },
+  {
+    "id": "ot_1148695",
+    "name": "Kitchen spoon Dal gutni maloi er big size kitchen item coconut shell dal ghutni mala orong-Brown",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1148695",
+    "unit_type": "kg",
+    "current_price": 296.0,
+    "normalized_price": 296.0,
+    "image": "https://images.othoba.com/images/thumbs/2864722_kitchen-spoon-dal-gutni-maloi-er-big-size-kitchen-item-coconut-shell-dal-ghutni-mala-orong-brown_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 375.0,
+    "discount_text": "21% OFF",
+    "rating": null,
+    "sold": 19
+  },
+  {
+    "id": "ot_1148642",
+    "name": "Coconut Shell 10 pieces for showpieces making coconut hard shell-Brown",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1148642",
+    "unit_type": "piece",
+    "current_price": 250.0,
+    "normalized_price": 25.0,
+    "image": "https://images.othoba.com/images/thumbs/2864622_coconut-shell-10-pieces-for-showpieces-making-coconut-hard-shell-brown_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 395.0,
+    "discount_text": "37% OFF",
+    "rating": null,
+    "sold": 43
+  },
+  {
+    "id": "ot_1148433",
+    "name": "500mg Coconut Shell Chips for Craft Making, Wooden Craft Material, Natural Handicraft, Eco-Friendly Crafting (500 Gram)",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1148433",
+    "unit_type": "kg",
+    "current_price": 216.0,
+    "normalized_price": 432.0,
+    "image": "https://images.othoba.com/images/thumbs/2864109_500mg-coconut-shell-chips-for-craft-making-wooden-craft-material-natural-handicraft-eco-friendly-cra_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 395.0,
+    "discount_text": "45% OFF",
+    "rating": null,
+    "sold": 35
+  },
+  {
+    "id": "ot_1148381",
+    "name": "Oyester Dry Mushroom Mushroom 250g",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1148381",
+    "unit_type": "kg",
+    "current_price": 2190.0,
+    "normalized_price": 8760.0,
+    "image": "https://images.othoba.com/images/thumbs/2863901_oyester-dry-mushroom-mushroom-250g_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 3890.0,
+    "discount_text": "44% OFF",
+    "rating": null,
+    "sold": 16
+  },
+  {
+    "id": "ot_1148307",
+    "name": "Coconuut, Coconut Seed 10 peices, mediam size",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1148307",
+    "unit_type": "kg",
+    "current_price": 816.0,
+    "normalized_price": 816.0,
+    "image": "https://images.othoba.com/images/thumbs/2863786_coconuut-coconut-seed-10-peices-mediam-size_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 1000.0,
+    "discount_text": "18% OFF",
+    "rating": null,
+    "sold": 43
+  },
+  {
+    "id": "ot_1148305",
+    "name": "Dry Coconut Seed 3 Pieces Coconuut",
+    "store": "othoba",
+    "category": "Fresh Produce",
+    "category_path": "Groceries > Fresh Produce",
+    "unit": "EGCR1148305",
+    "unit_type": "piece",
+    "current_price": 986.0,
+    "normalized_price": 328.6666666666667,
+    "image": "https://images.othoba.com/images/thumbs/2863782_dry-coconut-seed-3-pieces-coconuut_400.jpeg",
+    "url": "",
+    "first_seen": "2026-12-11",
+    "old_price": 1458.0,
+    "discount_text": "32% OFF",
     "rating": null,
     "sold": 41
   },
@@ -75993,7 +76425,7 @@
     "old_price": 2050.0,
     "discount_text": "40% OFF",
     "rating": null,
-    "sold": 53
+    "sold": 55
   },
   {
     "id": "ot_1151530",
@@ -76749,7 +77181,7 @@
     "old_price": null,
     "discount_text": "",
     "rating": null,
-    "sold": 50
+    "sold": 22
   },
   {
     "id": "ot_1106280",
@@ -79773,7 +80205,7 @@
     "old_price": 12000.0,
     "discount_text": "6% OFF",
     "rating": null,
-    "sold": 16
+    "sold": 18
   },
   {
     "id": "ot_932032",
@@ -81753,7 +82185,7 @@
     "old_price": 1710.0,
     "discount_text": "1% OFF",
     "rating": null,
-    "sold": 17
+    "sold": 51
   },
   {
     "id": "ot_803230",
@@ -82581,7 +83013,7 @@
     "old_price": 1807.0,
     "discount_text": "1% OFF",
     "rating": null,
-    "sold": 38
+    "sold": 14
   },
   {
     "id": "ot_803178",
@@ -83211,7 +83643,7 @@
     "old_price": 1711.0,
     "discount_text": "1% OFF",
     "rating": null,
-    "sold": 19
+    "sold": 54
   },
   {
     "id": "ot_803137",
@@ -85749,7 +86181,7 @@
     "old_price": 1814.0,
     "discount_text": "1% OFF",
     "rating": null,
-    "sold": 8
+    "sold": 32
   },
   {
     "id": "ot_802960",
@@ -86451,7 +86883,7 @@
     "old_price": 1597.0,
     "discount_text": "1 % Off",
     "rating": null,
-    "sold": 53
+    "sold": 15
   },
   {
     "id": "ot_802913",
@@ -86541,7 +86973,7 @@
     "old_price": 1370.0,
     "discount_text": "1% OFF",
     "rating": null,
-    "sold": 29
+    "sold": 38
   },
   {
     "id": "ot_802908",
@@ -86613,7 +87045,7 @@
     "old_price": 1791.0,
     "discount_text": "1 % Off",
     "rating": null,
-    "sold": 54
+    "sold": 8
   },
   {
     "id": "ot_802904",
@@ -86631,7 +87063,7 @@
     "old_price": 1790.0,
     "discount_text": "1% OFF",
     "rating": null,
-    "sold": 30
+    "sold": 44
   },
   {
     "id": "ot_802902",
@@ -86685,7 +87117,7 @@
     "old_price": 1684.0,
     "discount_text": "1% OFF",
     "rating": null,
-    "sold": 17
+    "sold": 15
   },
   {
     "id": "ot_802899",
@@ -89331,7 +89763,7 @@
     "old_price": 1680.0,
     "discount_text": "1% OFF",
     "rating": null,
-    "sold": 56
+    "sold": 39
   },
   {
     "id": "ot_765614",
@@ -90051,7 +90483,7 @@
     "old_price": 1658.0,
     "discount_text": "1% OFF",
     "rating": null,
-    "sold": 9
+    "sold": 33
   },
   {
     "id": "ot_765535",
@@ -90627,7 +91059,7 @@
     "old_price": 1548.0,
     "discount_text": "1% OFF",
     "rating": null,
-    "sold": 17
+    "sold": 37
   },
   {
     "id": "ot_765472",
@@ -91959,7 +92391,7 @@
     "old_price": 1603.0,
     "discount_text": "1 % Off",
     "rating": null,
-    "sold": 21
+    "sold": 32
   },
   {
     "id": "ot_765327",
@@ -93309,7 +93741,7 @@
     "old_price": 1716.0,
     "discount_text": "1% OFF",
     "rating": null,
-    "sold": 8
+    "sold": 51
   },
   {
     "id": "ot_765177",
@@ -111993,7 +112425,7 @@
     "old_price": 940.0,
     "discount_text": "17% OFF",
     "rating": null,
-    "sold": 35
+    "sold": 7
   },
   {
     "id": "ot_1149374",
@@ -112911,7 +113343,7 @@
     "old_price": 275.0,
     "discount_text": "10% OFF ",
     "rating": null,
-    "sold": 50
+    "sold": 44
   },
   {
     "id": "ot_1129791",
@@ -115755,7 +116187,7 @@
     "old_price": 121.0,
     "discount_text": "6% OFF",
     "rating": null,
-    "sold": 47
+    "sold": 19
   },
   {
     "id": "ot_931354",
@@ -115863,7 +116295,7 @@
     "old_price": 18453.0,
     "discount_text": "30% OFF",
     "rating": null,
-    "sold": 23
+    "sold": 17
   },
   {
     "id": "ot_910458",
@@ -115971,7 +116403,7 @@
     "old_price": 2350.0,
     "discount_text": "22% Off",
     "rating": null,
-    "sold": 50
+    "sold": 55
   },
   {
     "id": "ot_883866",
@@ -118617,7 +119049,7 @@
     "old_price": 1280.0,
     "discount_text": "1% OFF",
     "rating": null,
-    "sold": 35
+    "sold": 34
   },
   {
     "id": "ot_804750",
@@ -119445,7 +119877,7 @@
     "old_price": 1885.0,
     "discount_text": "1 % Off",
     "rating": null,
-    "sold": 51
+    "sold": 14
   },
   {
     "id": "ot_804700",
@@ -119931,7 +120363,7 @@
     "old_price": 1260.0,
     "discount_text": "1% OFF",
     "rating": null,
-    "sold": 30
+    "sold": 22
   },
   {
     "id": "ot_804668",
@@ -120579,7 +121011,7 @@
     "old_price": 3015.0,
     "discount_text": "1% OFF",
     "rating": null,
-    "sold": 15
+    "sold": 7
   },
   {
     "id": "ot_804626",
@@ -124287,7 +124719,7 @@
     "old_price": 3060.0,
     "discount_text": "1% OFF",
     "rating": null,
-    "sold": 31
+    "sold": 11
   },
   {
     "id": "ot_804390",
@@ -124305,7 +124737,7 @@
     "old_price": 2960.0,
     "discount_text": "1% OFF",
     "rating": null,
-    "sold": 32
+    "sold": 43
   },
   {
     "id": "ot_804388",
@@ -136689,7 +137121,7 @@
     "old_price": 1412.0,
     "discount_text": "11% Off",
     "rating": null,
-    "sold": 29
+    "sold": 34
   },
   {
     "id": "ot_663765",
@@ -140163,7 +140595,7 @@
     "old_price": 235.0,
     "discount_text": "24% Off",
     "rating": null,
-    "sold": 13
+    "sold": 40
   },
   {
     "id": "ot_665127",
@@ -140199,7 +140631,7 @@
     "old_price": 824.0,
     "discount_text": "24% Off",
     "rating": null,
-    "sold": 8
+    "sold": 45
   },
   {
     "id": "ot_665125",
@@ -144483,7 +144915,7 @@
     "old_price": 2057.0,
     "discount_text": "38% OFF",
     "rating": null,
-    "sold": 25
+    "sold": 20
   },
   {
     "id": "ot_885109",
@@ -147957,7 +148389,7 @@
     "old_price": 357.0,
     "discount_text": "50% OFF",
     "rating": null,
-    "sold": 45
+    "sold": 41
   },
   {
     "id": "ot_884876",
@@ -148659,7 +149091,7 @@
     "old_price": 381.0,
     "discount_text": "43% OFF",
     "rating": null,
-    "sold": 21
+    "sold": 55
   },
   {
     "id": "ot_884837",
@@ -149541,7 +149973,7 @@
     "old_price": 3596.0,
     "discount_text": "34% OFF",
     "rating": null,
-    "sold": 19
+    "sold": 23
   },
   {
     "id": "ot_884786",
@@ -151377,7 +151809,7 @@
     "old_price": 150.0,
     "discount_text": "21% OFF",
     "rating": null,
-    "sold": 37
+    "sold": 20
   },
   {
     "id": "ot_884647",
@@ -158253,7 +158685,7 @@
     "old_price": 220.0,
     "discount_text": "59% OFF",
     "rating": null,
-    "sold": 10
+    "sold": 56
   },
   {
     "id": "ot_624750",
