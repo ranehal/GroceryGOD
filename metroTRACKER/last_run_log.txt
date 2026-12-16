@@ -1,15 +1,17 @@
-Last Run: 2026-12-16 00:17:45
+Last Run: 2026-12-17 00:50:16
 ------------------------------
-Total Scraped: 2127
-New Items: 20
+Total Scraped: 2136
+In Stock: 819
+Out of Stock: 1317
+New Items: 8
 ------------------------------
 Categories:
-- Food & Grocery: 962
-- Baby Items & Care: 218
-- Beverage: 197
+- Food & Grocery: 964
+- Baby Items & Care: 221
+- Beverage: 198
 - Frozen Food: 185
 - Electric & Electronics: 171
 - Household & Cleaning: 138
 - Grains & Commodities: 135
-- Home & Kitchen: 109
+- Home & Kitchen: 112
 - Office & Stationary: 12
