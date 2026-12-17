@@ -1,9 +1,9 @@
-Last Run: 2026-12-17 12:39:41
+Last Run: 2026-12-18 03:17:42
 ------------------------------
 Total Scraped: 2140
-In Stock: 820
-Out of Stock: 1320
-New Items: 4
+In Stock: 813
+Out of Stock: 1327
+New Items: 0
 ------------------------------
 Categories:
 - Food & Grocery: 964
