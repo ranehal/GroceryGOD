@@ -1,19 +1,19 @@
-Last Run: 2026-12-16 00:18:14
+Last Run: 2026-12-17 12:40:00
 ------------------------------
-Total Scraped: 11640
-Web Scraped: 10738
-App API Scraped: 6379
-Combined Unique: 11640
+Total Scraped: 11417
+Web Scraped: 10750
+App API Scraped: 5932
+Combined Unique: 11417
 ------------------------------
 Categories:
-- Snacks: 1509
+- Snacks: 1740
 - Fishing: 889
-- Baking & Cooking: 833
-- Beverages: 771
-- Grocery Staples: 665
+- Baking & Cooking: 861
+- Beverages: 785
+- Grocery Staples: 660
 - Fish & Aquarium Supplies: 593
-- Fresh Produce: 590
 - daily-bazar: 564
-- Irons & Garment Steamers: 430
-- Coffee, Tea & Beverages: 414
+- Irons & Garment Steamers: 431
+- Coffee, Tea & Beverages: 407
+- Dairy & Eggs: 331
 ... and 46 more.

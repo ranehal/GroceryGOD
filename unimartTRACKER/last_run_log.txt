@@ -1,17 +1,17 @@
-Last Run: 2026-12-16 00:18:49
+Last Run: 2026-12-17 12:41:56
 ------------------------------
 Total Scraped: 1800
-New Items: 2
+New Items: 0
 ------------------------------
 Categories:
-- Whole Spice: 91
-- Shampoo: 68
-- Chips: 44
-- Grinded Spice: 44
-- Feeding Accessories Kit: 43
-- Imported Wafers: 41
-- Socks: 39
-- Toothpaste: 32
-- Cookies: 30
-- Soft Drinks: 28
-... and 295 more.
+- Whole Spice: 83
+- Shampoo: 71
+- Toothpaste: 44
+- Grinded Spice: 43
+- Chips: 42
+- Imported Wafers: 42
+- Feeding Accessories Kit: 40
+- Socks: 36
+- Cookies: 31
+- Pasteurized Full Cream Milk: 29
+... and 289 more.
