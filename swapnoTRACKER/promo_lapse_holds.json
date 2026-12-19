@@ -1,0 +1,30 @@
+{
+ "broilerchickenbreastbonelesskg": {
+  "campaign": "Weekend Fresh Deal",
+  "date": "2026-12-20",
+  "held_price": 597,
+  "observed_price": 615,
+  "prev_date": "2026-12-19"
+ },
+ "broilerchickendrumstickwithoutskinkg": {
+  "campaign": "Weekend Fresh Deal",
+  "date": "2026-12-20",
+  "held_price": 495,
+  "observed_price": 515,
+  "prev_date": "2026-12-19"
+ },
+ "koyelermangshoquailmeatdressed55gmpcs": {
+  "campaign": "Weekend Fresh Deal",
+  "date": "2026-12-20",
+  "held_price": 70,
+  "observed_price": 75,
+  "prev_date": "2026-12-19"
+ },
+ "roastchicken": {
+  "campaign": "Weekend Fresh Deal",
+  "date": "2026-12-20",
+  "held_price": 200,
+  "observed_price": 210,
+  "prev_date": "2026-12-19"
+ }
+}
