@@ -1,17 +1,290 @@
 {
+ "aabeshmagicblendblacktea200gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 110,
+  "observed_price": 130,
+  "prev_date": "2026-12-23"
+ },
+ "acinutrilifeblackrice1kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 230,
+  "observed_price": 250,
+  "prev_date": "2026-12-23"
+ },
+ "acinutrilifebrownrice1kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 120,
+  "observed_price": 135,
+  "prev_date": "2026-12-23"
+ },
+ "acinutrilifebrownrice5kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 550,
+  "observed_price": 600,
+  "prev_date": "2026-12-23"
+ },
+ "acipureatta1kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 58,
+  "observed_price": 65,
+  "prev_date": "2026-12-23"
+ },
+ "acipureatta2kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 125,
+  "observed_price": 140,
+  "prev_date": "2026-12-23"
+ },
+ "acipurebanglamatirice5kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 540,
+  "observed_price": 560,
+  "prev_date": "2026-12-23"
+ },
+ "acipuregheetoastbiscuit20015gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 70,
+  "observed_price": 80,
+  "prev_date": "2026-12-23"
+ },
+ "acipuremaida1kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 80,
+  "observed_price": 90,
+  "prev_date": "2026-12-23"
+ },
+ "acipureminiketjirashailrice10kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 910,
+  "observed_price": 950,
+  "prev_date": "2026-12-23"
+ },
+ "acipureminiketjirashailrice5kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 460,
+  "observed_price": 480,
+  "prev_date": "2026-12-23"
+ },
+ "acnolantibacterialhandwashlimefresh200ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 89,
+  "observed_price": 105,
+  "prev_date": "2026-12-23"
+ },
+ "akijessentialchinigurarice1kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 215,
+  "observed_price": 230,
+  "prev_date": "2026-12-23"
+ },
+ "akijessentialpremiumbasmati1kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 430,
+  "observed_price": 480,
+  "prev_date": "2026-12-23"
+ },
+ "akijessentialredlentil1kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 140,
+  "observed_price": 145,
+  "prev_date": "2026-12-23"
+ },
+ "akijessentialsuji500gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 43,
+  "observed_price": 48,
+  "prev_date": "2026-12-23"
+ },
+ "aromabasmatirice1kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 430,
+  "observed_price": 480,
+  "prev_date": "2026-12-23"
+ },
+ "aromachinigurarice1kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 195,
+  "observed_price": 220,
+  "prev_date": "2026-12-23"
+ },
+ "aromachinigurarice2kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 390,
+  "observed_price": 440,
+  "prev_date": "2026-12-23"
+ },
+ "aromachinigurarice5kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 1000,
+  "observed_price": 1100,
+  "prev_date": "2026-12-23"
+ },
+ "br28riceloosekg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 59,
+  "observed_price": 62,
+  "prev_date": "2026-12-23"
+ },
  "broilerchickenbreastbonelesskg": {
   "campaign": "Weekend Fresh Deal",
-  "date": "2026-12-20",
+  "date": "2026-12-24",
   "held_price": 597,
-  "observed_price": 615,
-  "prev_date": "2026-12-19"
+  "observed_price": 599,
+  "prev_date": "2026-12-23"
  },
  "broilerchickendrumstickwithoutskinkg": {
   "campaign": "Weekend Fresh Deal",
-  "date": "2026-12-20",
-  "held_price": 495,
-  "observed_price": 515,
-  "prev_date": "2026-12-19"
+  "date": "2026-12-24",
+  "held_price": 505,
+  "observed_price": 509,
+  "prev_date": "2026-12-23"
+ },
+ "chinigurariceloosepbrri34kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 185,
+  "observed_price": 200,
+  "prev_date": "2026-12-23"
+ },
+ "colgatetotalsensitivetoothpaste150gmfreetoothbrushindia": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 350,
+  "observed_price": 380,
+  "prev_date": "2026-12-23"
+ },
+ "dcareglassmultisurfacecleaner350100ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 150,
+  "observed_price": 170,
+  "prev_date": "2026-12-23"
+ },
+ "dermouacnecream50gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 623,
+  "observed_price": 890,
+  "prev_date": "2026-12-23"
+ },
+ "doodleskoreanramenspicynoodles496gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 200,
+  "observed_price": 220,
+  "prev_date": "2026-12-23"
+ },
+ "enchanteurcharmingbodymist150ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 399,
+  "observed_price": 450,
+  "prev_date": "2026-12-23"
+ },
+ "enchanteurgorgeousrollon50ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 255,
+  "observed_price": 280,
+  "prev_date": "2026-12-23"
+ },
+ "enchanteurluxeedpdor50mlid": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 1900,
+  "observed_price": 2200,
+  "prev_date": "2026-12-23"
+ },
+ "enchanteurluxeedpnoir50mlid": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 1900,
+  "observed_price": 2200,
+  "prev_date": "2026-12-23"
+ },
+ "enchanteurrollondeoenticing50ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 255,
+  "observed_price": 280,
+  "prev_date": "2026-12-23"
+ },
+ "enchanteurrollondeoromantic50ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 255,
+  "observed_price": 280,
+  "prev_date": "2026-12-23"
+ },
+ "enchanteurstunningbodyspray150ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 399,
+  "observed_price": 450,
+  "prev_date": "2026-12-23"
+ },
+ "everglowsunsafespf5050mlthailand": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 1200,
+  "observed_price": 1295,
+  "prev_date": "2026-12-23"
+ },
+ "finlayshinraijapanesegreentea50gmbib": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 230,
+  "observed_price": 250,
+  "prev_date": "2026-12-23"
+ },
+ "finlayspremiumtea400gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 250,
+  "observed_price": 290,
+  "prev_date": "2026-12-23"
+ },
+ "freshchinigurarice1kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 215,
+  "observed_price": 230,
+  "prev_date": "2026-12-23"
+ },
+ "freshsuji500gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 45,
+  "observed_price": 50,
+  "prev_date": "2026-12-23"
+ },
+ "freshsuperpremiumsalt1kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 37,
+  "observed_price": 42,
+  "prev_date": "2026-12-23"
  },
  "fulcopycauliflower": {
   "campaign": "Weekend Fresh Deal",
@@ -20,12 +293,54 @@
   "observed_price": 65,
   "prev_date": "2026-12-22"
  },
+ "goldafreshlocalcultured3040pcskg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 850,
+  "observed_price": 890,
+  "prev_date": "2026-12-23"
+ },
+ "goldenharvestchickenstrips250gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 252,
+  "observed_price": 280,
+  "prev_date": "2026-12-23"
+ },
+ "gooddaycappuccino25gmindonesia": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 70,
+  "observed_price": 80,
+  "prev_date": "2026-12-23"
+ },
+ "gooddaycappuccinonosugar13gmindonesia": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 65,
+  "observed_price": 70,
+  "prev_date": "2026-12-23"
+ },
+ "hilshafreshlocalcaptured300399gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 345,
+  "observed_price": 380,
+  "prev_date": "2026-12-23"
+ },
  "kachkifreshlocalcaptured": {
   "campaign": "Weekend Fresh Deal",
   "date": "2026-12-23",
   "held_price": 520,
   "observed_price": 550,
   "prev_date": "2026-12-22"
+ },
+ "koralfreshlocalcaptured500899kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 345,
+  "observed_price": 360,
+  "prev_date": "2026-12-23"
  },
  "koyelermangshoquailmeatdressed55gmpcs": {
   "campaign": "Weekend Fresh Deal",
@@ -34,11 +349,368 @@
   "observed_price": 75,
   "prev_date": "2026-12-19"
  },
+ "kumarikaherbalhairoil20040ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 250,
+  "observed_price": 270,
+  "prev_date": "2026-12-23"
+ },
+ "lilyadvancedhairgrowthserumoil200ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 220,
+  "observed_price": 250,
+  "prev_date": "2026-12-23"
+ },
+ "lilyberrylipbalm45ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 109,
+  "observed_price": 130,
+  "prev_date": "2026-12-23"
+ },
+ "lilypineapplelipbalm45ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 109,
+  "observed_price": 130,
+  "prev_date": "2026-12-23"
+ },
+ "lilysheabutterlipbalm45ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 109,
+  "observed_price": 130,
+  "prev_date": "2026-12-23"
+ },
+ "lilyvanillalipbalm45ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 109,
+  "observed_price": 130,
+  "prev_date": "2026-12-23"
+ },
+ "lombabegunbegunibrinjallong": {
+  "campaign": "Weekend Fresh Deal",
+  "date": "2026-12-24",
+  "held_price": 150,
+  "observed_price": 170,
+  "prev_date": "2026-12-23"
+ },
+ "lottexylitolblueberrymintgum116gmvietnam": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 90,
+  "observed_price": 110,
+  "prev_date": "2026-12-23"
+ },
+ "lottexylitolblueberrymintgum261gmvietnam": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 140,
+  "observed_price": 170,
+  "prev_date": "2026-12-23"
+ },
+ "lottexylitolfreshmintgum551gmvn": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 280,
+  "observed_price": 330,
+  "prev_date": "2026-12-23"
+ },
+ "lottexylitollimemintgum116gmvietnam": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 90,
+  "observed_price": 110,
+  "prev_date": "2026-12-23"
+ },
+ "lottexylitollimemintgum551gmvn": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 280,
+  "observed_price": 330,
+  "prev_date": "2026-12-23"
+ },
+ "lottexylitolstrawberrymintgum116gmvietnam": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 90,
+  "observed_price": 110,
+  "prev_date": "2026-12-23"
+ },
+ "lucyoliveoil100mlbottle": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 330,
+  "observed_price": 360,
+  "prev_date": "2026-12-23"
+ },
+ "mediplusfluoridegeltoothpaste100gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 80,
+  "observed_price": 100,
+  "prev_date": "2026-12-23"
+ },
+ "miniketricepremiumloosekg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 66,
+  "observed_price": 70,
+  "prev_date": "2026-12-23"
+ },
+ "moshurdalloosestandardkg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 95,
+  "observed_price": 105,
+  "prev_date": "2026-12-23"
+ },
+ "nazirshailricestandardloosekg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 63,
+  "observed_price": 65,
+  "prev_date": "2026-12-23"
+ },
+ "nissingekikararasaayampedashotchickenramen118gmindonesia": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 195,
+  "observed_price": 230,
+  "prev_date": "2026-12-23"
+ },
+ "nissinpremiumhotchicken121gmindonesia": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 180,
+  "observed_price": 230,
+  "prev_date": "2026-12-23"
+ },
+ "parachuteeggshineshampoo160ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 115,
+  "observed_price": 140,
+  "prev_date": "2026-12-23"
+ },
+ "parachutepetroleumjelly47gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 55,
+  "observed_price": 65,
+  "prev_date": "2026-12-23"
+ },
+ "parachuteskinpurepetroleumjelly95ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 80,
+  "observed_price": 110,
+  "prev_date": "2026-12-23"
+ },
+ "pustiaromaticchinigurarice1kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 200,
+  "observed_price": 215,
+  "prev_date": "2026-12-23"
+ },
+ "pustimustardoil500ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 175,
+  "observed_price": 195,
+  "prev_date": "2026-12-23"
+ },
+ "revivemoisturizinglotion200ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 239,
+  "observed_price": 270,
+  "prev_date": "2026-12-23"
+ },
  "roastchicken": {
   "campaign": "Weekend Fresh Deal",
   "date": "2026-12-20",
   "held_price": 200,
   "observed_price": 210,
   "prev_date": "2026-12-19"
+ },
+ "romanobodysprayattitude150mlvietnam": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 375,
+  "observed_price": 500,
+  "prev_date": "2026-12-23"
+ },
+ "romanobodysprayclassic150mlvietnam": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 375,
+  "observed_price": 500,
+  "prev_date": "2026-12-23"
+ },
+ "romanobodysprayvippassion150mlvietnam": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 375,
+  "observed_price": 500,
+  "prev_date": "2026-12-23"
+ },
+ "ruifreshlocalcultured5699kg": {
+  "campaign": "Weekend Fresh Deal",
+  "date": "2026-12-24",
+  "held_price": 820,
+  "observed_price": 850,
+  "prev_date": "2026-12-23"
+ },
+ "rupchandaatta1kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 60,
+  "observed_price": 70,
+  "prev_date": "2026-12-23"
+ },
+ "rupchandaminiketjirashailrice10kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 920,
+  "observed_price": 950,
+  "prev_date": "2026-12-23"
+ },
+ "sedaapsupremekoreanspicychickennoodles348gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 200,
+  "observed_price": 300,
+  "prev_date": "2026-12-23"
+ },
+ "shalgomturnipgreenkg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 70,
+  "observed_price": 75,
+  "prev_date": "2026-12-23"
+ },
+ "shukranchinigurarice1kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 205,
+  "observed_price": 220,
+  "prev_date": "2026-12-23"
+ },
+ "signalcavityfightertoothpaste76gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 100,
+  "observed_price": 120,
+  "prev_date": "2026-12-23"
+ },
+ "soptodingacaramelpopcorn70gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 90,
+  "observed_price": 100,
+  "prev_date": "2026-12-23"
+ },
+ "soptodingacbuttersaltedmasalapopcorn130gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 173,
+  "observed_price": 190,
+  "prev_date": "2026-12-23"
+ },
+ "soptodingacbuttersaltedmasalapopcorn70gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 90,
+  "observed_price": 100,
+  "prev_date": "2026-12-23"
+ },
+ "soptodingachocolatepopcorn130gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 173,
+  "observed_price": 190,
+  "prev_date": "2026-12-23"
+ },
+ "soptodingachocolatepopcorn70gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 90,
+  "observed_price": 100,
+  "prev_date": "2026-12-23"
+ },
+ "soptodingactomatomasalapopcorn130gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 173,
+  "observed_price": 190,
+  "prev_date": "2026-12-23"
+ },
+ "soptodingactomatomasalapopcorn70gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 90,
+  "observed_price": 100,
+  "prev_date": "2026-12-23"
+ },
+ "sparktilescleaner1ltr": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 160,
+  "observed_price": 180,
+  "prev_date": "2026-12-23"
+ },
+ "sparktilescleaner500ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 90,
+  "observed_price": 100,
+  "prev_date": "2026-12-23"
+ },
+ "sultanblacktea200gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 105,
+  "observed_price": 120,
+  "prev_date": "2026-12-23"
+ },
+ "sunshineatta2kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 120,
+  "observed_price": 140,
+  "prev_date": "2026-12-23"
+ },
+ "sunshinemaida2kg": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 155,
+  "observed_price": 170,
+  "prev_date": "2026-12-23"
+ },
+ "toimoivanillacreamwaferbiscuit98gm": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 35,
+  "observed_price": 50,
+  "prev_date": "2026-12-23"
+ },
+ "vaselineintensivecareppjelly91ml": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 17,
+  "observed_price": 20,
+  "prev_date": "2026-12-23"
+ },
+ "vibepresenceperfumespray120mlindia": {
+  "campaign": "Hot Deals",
+  "date": "2026-12-24",
+  "held_price": 260,
+  "observed_price": 520,
+  "prev_date": "2026-12-23"
  }
 }

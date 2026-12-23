@@ -1,17 +1,17 @@
-Last Run: 2026-12-23 09:45:48
+Last Run: 2026-12-24 03:55:45
 ------------------------------
-Total Scraped: 12270
+Total Scraped: 11218
 New Items: 0
 ------------------------------
 Categories:
 - Food: 2447
 - Personal Care: 949
 - Snacks: 651
-- Hot Deals: 556
-- Great Savings 3: 459
 - Cooking: 392
 - Home Cleaning: 341
 - Beverages: 308
 - Candy & Chocolate: 258
 - Biscuits: 248
-... and 169 more.
+- Dairy: 208
+- Skincare: 194
+... and 167 more.

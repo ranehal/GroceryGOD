@@ -7,20 +7,6 @@
       "expanded": true,
       "categories": [
         {
-          "name": "A Place For Your Grocery Needs 5",
-          "url": "https://www.shwapno.com/A-Place-For-Your-Grocery-Needs-5",
-          "id": "662a35d5d965db51765fa97d",
-          "type": "deal",
-          "enabled": true
-        },
-        {
-          "name": "Hot Deals",
-          "url": "https://www.shwapno.com/Hot-Deals",
-          "id": "66d9913ce159d315bfa55ada",
-          "type": "deal",
-          "enabled": true
-        },
-        {
           "name": "Great Savings 3",
           "url": "https://www.shwapno.com/great-savings-3",
           "id": "6625f755c73e4d62ca771441",
@@ -45,6 +31,20 @@
           "name": "Deals On Toys Household Items",
           "url": "https://www.shwapno.com/deals-on-toys-household-items",
           "id": "661e3dfb366a4503f1b19391",
+          "type": "deal",
+          "enabled": true
+        },
+        {
+          "name": "Hot Deals",
+          "url": "https://www.shwapno.com/Hot-Deals",
+          "id": "66d9913ce159d315bfa55ada",
+          "type": "deal",
+          "enabled": true
+        },
+        {
+          "name": "A Place For Your Grocery Needs 5",
+          "url": "https://www.shwapno.com/A-Place-For-Your-Grocery-Needs-5",
+          "id": "662a35d5d965db51765fa97d",
           "type": "deal",
           "enabled": true
         },
