@@ -13,6 +13,20 @@
   "observed_price": 515,
   "prev_date": "2026-12-19"
  },
+ "fulcopycauliflower": {
+  "campaign": "Weekend Fresh Deal",
+  "date": "2026-12-23",
+  "held_price": 40,
+  "observed_price": 65,
+  "prev_date": "2026-12-22"
+ },
+ "kachkifreshlocalcaptured": {
+  "campaign": "Weekend Fresh Deal",
+  "date": "2026-12-23",
+  "held_price": 520,
+  "observed_price": 550,
+  "prev_date": "2026-12-22"
+ },
  "koyelermangshoquailmeatdressed55gmpcs": {
   "campaign": "Weekend Fresh Deal",
   "date": "2026-12-20",
