@@ -1,17 +1,17 @@
-Last Run: 2026-12-26 02:38:45
+Last Run: 2026-12-27 01:38:33
 ------------------------------
-Total Scraped: 13857
-New Items: 0
+Total Scraped: 13792
+New Items: 10
 ------------------------------
 Categories:
 - Shampoo: 473
 - Whole Spice: 305
 - Chips: 293
 - Chocolate Bar: 268
-- Grinded Spice: 254
+- Grinded Spice: 253
 - Socks: 233
-- Local Biscuit: 231
+- Local Biscuit: 230
 - Toothpaste: 204
-- Soft Drinks: 191
-- Recipe Spice/ Curry Mix: 181
+- Soft Drinks: 189
+- Recipe Spice/ Curry Mix: 182
 ... and 480 more.

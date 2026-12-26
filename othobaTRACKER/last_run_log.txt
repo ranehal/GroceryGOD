@@ -1,9 +1,9 @@
-Last Run: 2026-12-26 02:26:14
+Last Run: 2026-12-27 01:25:10
 ------------------------------
-Total Scraped: 11433
+Total Scraped: 11437
 Web Scraped: 11096
-App API Scraped: 5632
-Combined Unique: 11433
+App API Scraped: 5642
+Combined Unique: 11437
 ------------------------------
 Categories:
 - Snacks: 1756
@@ -15,5 +15,5 @@ Categories:
 - daily-bazar: 564
 - Irons & Garment Steamers: 440
 - Coffee, Tea & Beverages: 407
-- Lubricants & Oils: 330
+- Dairy & Eggs: 330
 ... and 45 more.
