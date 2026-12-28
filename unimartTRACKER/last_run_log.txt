@@ -1,11 +1,11 @@
-Last Run: 2026-12-27 01:38:33
+Last Run: 2026-12-28 17:38:25
 ------------------------------
-Total Scraped: 13792
-New Items: 10
+Total Scraped: 13789
+New Items: 8
 ------------------------------
 Categories:
-- Shampoo: 473
-- Whole Spice: 305
+- Shampoo: 472
+- Whole Spice: 303
 - Chips: 293
 - Chocolate Bar: 268
 - Grinded Spice: 253

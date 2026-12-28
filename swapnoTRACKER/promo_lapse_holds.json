@@ -146,12 +146,19 @@
   "observed_price": 62,
   "prev_date": "2026-12-23"
  },
+ "broccolip": {
+  "campaign": "Weekend Fresh Deal",
+  "date": "2026-12-28",
+  "held_price": 80,
+  "observed_price": 90,
+  "prev_date": "2026-12-27"
+ },
  "broilerchickenbreastbonelesskg": {
   "campaign": "Weekend Fresh Deal",
-  "date": "2026-12-24",
-  "held_price": 597,
-  "observed_price": 599,
-  "prev_date": "2026-12-23"
+  "date": "2026-12-28",
+  "held_price": 609,
+  "observed_price": 615,
+  "prev_date": "2026-12-27"
  },
  "broilerchickendrumstickwithoutskinkg": {
   "campaign": "Weekend Fresh Deal",
@@ -447,6 +454,13 @@
   "observed_price": 360,
   "prev_date": "2026-12-23"
  },
+ "maltaorange": {
+  "campaign": "Weekend Fresh Deal",
+  "date": "2026-12-28",
+  "held_price": 279,
+  "observed_price": 290,
+  "prev_date": "2026-12-27"
+ },
  "mediplusfluoridegeltoothpaste100gm": {
   "campaign": "Hot Deals",
   "date": "2026-12-24",
@@ -510,6 +524,13 @@
   "observed_price": 110,
   "prev_date": "2026-12-23"
  },
+ "peyaraguavathaibreedrajkg": {
+  "campaign": "Weekend Fresh Deal",
+  "date": "2026-12-28",
+  "held_price": 105,
+  "observed_price": 115,
+  "prev_date": "2026-12-27"
+ },
  "pustiaromaticchinigurarice1kg": {
   "campaign": "Hot Deals",
   "date": "2026-12-24",
@@ -533,10 +554,10 @@
  },
  "roastchicken": {
   "campaign": "Weekend Fresh Deal",
-  "date": "2026-12-20",
+  "date": "2026-12-28",
   "held_price": 200,
-  "observed_price": 210,
-  "prev_date": "2026-12-19"
+  "observed_price": 205,
+  "prev_date": "2026-12-27"
  },
  "romanobodysprayattitude150mlvietnam": {
   "campaign": "Hot Deals",
@@ -593,6 +614,13 @@
   "held_price": 70,
   "observed_price": 75,
   "prev_date": "2026-12-23"
+ },
+ "shobujsheembeanflatkg": {
+  "campaign": "Weekend Fresh Deal",
+  "date": "2026-12-28",
+  "held_price": 65,
+  "observed_price": 70,
+  "prev_date": "2026-12-27"
  },
  "shukranchinigurarice1kg": {
   "campaign": "Hot Deals",
