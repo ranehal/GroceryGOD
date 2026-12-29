@@ -1,22 +1,22 @@
-Last Run: 2026-12-28 17:29:26
+Last Run: 2026-12-29 05:33:58
 ------------------------------
-Total Scraped: 200
-In Stock: 194
-Out of Stock: 6
+Total Scraped: 100
+In Stock: 99
+Out of Stock: 1
 New Items: 0
 Catalog Sweep: SKIPPED (health guard)
-Pages OK: 2
+Pages OK: 1
 Last Error: rest_route HTTP 403 | browser tier JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 ------------------------------
 Categories:
-- Cosmetics: 97
-- Coffee: 15
-- New Arrivals: 12
-- Chocolate: 12
-- Baby Care: 10
+- Cosmetics: 59
 - Shampoo: 9
-- Food: 9
-- Skin Care: 8
-- Winter Collection: 5
-- Body Care: 5
-... and 10 more.
+- Baby Care: 5
+- Skin Care: 4
+- New Arrivals: 4
+- Winter Collection: 4
+- Body Care: 4
+- Chocolate: 3
+- Coffee: 2
+- Sunscreen: 2
+... and 4 more.
